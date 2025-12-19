@@ -64,7 +64,7 @@ This application provides:
 
 ```bash
 git clone <your-repo-url>
-cd Shubham_assignment
+cd Insyd_assignment
 ```
 
 ### 2. Backend Setup
