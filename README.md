@@ -110,6 +110,21 @@ The frontend will run on `http://localhost:3000`
 
 Open your browser and go to `http://localhost:3000`
 
+
+## Environment Variables
+
+### Backend (.env)
+```
+PORT=5000
+MONGODB_URI=mongodb://localhost:27017/inventory_db
+NODE_ENV=development
+```
+
+### Frontend (.env.local)
+```
+NEXT_PUBLIC_API_URL=http://localhost:5000/api
+```
+
 ## API Endpoints
 
 ### Products
@@ -188,19 +203,6 @@ Categories:
 - 🔴 **Critical** (0-39): Consider clearance/discontinuation
 
 
-## Environment Variables
-
-### Backend (.env)
-```
-PORT=5000
-MONGODB_URI=mongodb://localhost:27017/inventory_db
-NODE_ENV=development
-```
-
-### Frontend (.env.local)
-```
-NEXT_PUBLIC_API_URL=http://localhost:5000/api
-```
 
 ## Assumptions Made
 
