@@ -63,7 +63,7 @@ This application provides:
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone <this-repo-url >
 cd Insyd_assignment
 ```
 
@@ -187,19 +187,6 @@ Categories:
 - 🟡 **Warning** (40-69): Monitor closely
 - 🔴 **Critical** (0-39): Consider clearance/discontinuation
 
-## Deployment
-
-### Backend (Railway/Render)
-1. Push code to GitHub
-2. Connect to Railway or Render
-3. Add environment variables (MONGODB_URI, PORT)
-4. Deploy
-
-### Frontend (Vercel)
-1. Push code to GitHub
-2. Import project in Vercel
-3. Add environment variable (NEXT_PUBLIC_API_URL)
-4. Deploy
 
 ## Environment Variables
 
@@ -223,15 +210,6 @@ NEXT_PUBLIC_API_URL=http://localhost:5000/api
 4. Indian Rupee (INR) as currency
 5. Categories pre-seeded for AEC materials
 
-## Future Enhancements
-
-- [ ] Barcode/QR code scanning
-- [ ] Multi-warehouse support
-- [ ] User authentication & roles
-- [ ] Supplier management
-- [ ] PDF/Excel report exports
-- [ ] Mobile application
-- [ ] Predictive reordering with ML
 
 ## License
 
